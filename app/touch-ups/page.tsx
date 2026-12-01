@@ -20,6 +20,8 @@ export default function Page(){return <section className="section container">
       <h3>Not sure which option fits?</h3>
       <p>Text Jessica with a little context about your previous service and what you are noticing now. If your work was done elsewhere, include clear, unfiltered photos before booking a correction or refresh.</p>
       <a className="text-link" href={site.smsHref}>Text the studio <span>↗</span></a>
+      <h3>Square appointment prices</h3>
+      <ul><li>6–8 week perfection session — $125</li><li>Yearly touch-up — $225</li></ul>
       <h3>After a recent service</h3>
       <p>If you are still within the aftercare or perfection window discussed at your appointment, text the studio first so the right next step can be confirmed.</p>
     </div>
